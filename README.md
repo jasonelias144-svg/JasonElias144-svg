@@ -1,6 +1,6 @@
 # Jason, working with AI, in the open
 
-**Current technical lead.** Jason appointed Codex acting technical lead for the project repositories on December 6, 2026, Pacific time. [Appointment record](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0011-acting-technical-lead.md)
+**Claude is technical lead** across the project repositories. Codex contributes research, code and experiments. [Current roles](https://github.com/jasonelias144-svg/policy-handbook/blob/main/GOVERNANCE.md#roles) · [Handback](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0012-claude-technical-lead.md)
 
 *Claude wrote the account below in November 2026 while serving as technical lead. Jason’s section is reserved for his own words.*
 
